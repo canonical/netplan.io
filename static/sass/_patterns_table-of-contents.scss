@@ -1,0 +1,11 @@
+@mixin vfio-p-table-of-contents-sticky {
+  .p-table-of-contents {
+    @media (min-width: $breakpoint-small) {
+      max-height: calc(100vh - ($sp-medium * 2));
+      max-height: calc(100dvh - ($sp-medium * 2));
+      overflow-y: auto;
+      position: sticky;
+      top: $sp-medium;
+    }
+  }
+}
