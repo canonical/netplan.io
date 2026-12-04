@@ -52,7 +52,7 @@
     "postcss": "8.5.34",
     "postcss-cli": "10.1.0",
     "prettier": "2.8.8",
-    "sass": "1.108.2",
+    "sass": "1.99.0",
     "stylelint": "14.16.1",
     "stylelint-config-standard-scss": "^6.1.0",
     "stylelint-order": "5.0.0",
