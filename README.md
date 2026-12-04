@@ -34,18 +34,28 @@ This will build the CSS/JS and start the Flask server at http://127.0.0.1:8024. 
 - `task clean` - Remove build artifacts and dependencies
 - `task clean-all` - Complete environment reset
 
-### Using Docker (Alternative)
+### Using Workshop (Alternative)
 
 **Prerequisites:**
-- [dotrun](https://github.com/canonical/dotrun/) installed
-
+- [Workshop](https://ubuntu.com/workshop/docs/) installed, with LXD 6.8 or newer
 
 ```bash
-# at project root
-dotrun
+# install Workshop
+sudo snap install --classic workshop
+
+# first-time setup
+workshop launch
+
+# Start the development server with watch mode
+workshop run -- start
 ```
 
-Once the containers are setup, you can visit <http://127.0.0.1:8024> in your browser.
+This builds the CSS/JS, starts the Flask server at http://127.0.0.1:8024, and forwards that port to your machine. Stop the server with `Ctrl+C`.
+
+**Useful actions:**
+- `workshop run -- build` - Build CSS and JavaScript assets
+- `workshop run -- test` - Build assets, run the linters and the Python tests
+- `workshop run -- yarn <script>` - Run an individual Yarn script
 
 # Deploy
 You can find the deployment config in the deploy folder.

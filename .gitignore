@@ -54,6 +54,7 @@ _site/
 env/
 env[23]/
 .venv
+.workshop.lock
 .dotrun.json
 .vscode
 
