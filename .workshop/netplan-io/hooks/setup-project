@@ -1,0 +1,19 @@
+set -eu
+
+uv venv --allow-existing
+uv pip install -r requirements.txt
+yarn install --immutable
+
+cat <<'EOF' > ~/.netplan-env
+. /project/.venv/bin/activate
+set -a
+. /project/.env
+if [ -f /project/.env.local ]; then
+    . /project/.env.local
+fi
+set +a
+EOF
+
+if ! grep -qF '. "$HOME/.netplan-env"' ~/.profile; then
+    printf '\n. "$HOME/.netplan-env"\n' >> ~/.profile
+fi

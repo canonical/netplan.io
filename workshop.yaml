@@ -1,0 +1,26 @@
+name: netplan-io
+base: ubuntu@24.04
+
+sdks:
+  - name: uv
+    channel: latest/stable
+  - name: node
+    channel: 24/stable
+
+  - name: project-netplan-io
+    slots:
+      app:
+        interface: tunnel
+        endpoint: localhost:8024
+
+  - name: system
+    plugs:
+      app:
+        interface: tunnel
+        endpoint: localhost:8024
+
+actions:
+  start: yarn start
+  build: yarn build
+  test: yarn build && yarn test
+  yarn: yarn "$@"
