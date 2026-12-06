@@ -9,5 +9,7 @@
 // import cookie policy
 @import "@canonical/cookie-policy/build/css/cookie-policy";
 @import "patterns_syntax-highlight";
+@import "patterns_table-of-contents";
 @include vfio-p-syntax-highlight;
 @include vanilla;
+@include vfio-p-table-of-contents-sticky;
