@@ -20,15 +20,15 @@
     hashery "^1.5.1"
     keyv "^5.6.0"
 
-"@canonical/cookie-policy@3.10.0":
-  version "3.10.0"
-  resolved "https://registry.yarnpkg.com/@canonical/cookie-policy/-/cookie-policy-3.10.0.tgz#bc17a6900b3014c2f262948d5a8b3a52acba9926"
-  integrity sha512-sAVw8fdD2RgwSI2YImvlOfn79FRFbbqd0TaD3UHYXfL58qVRAXFxqqymbp4qISN4agi8UuZ2+kqq9zOcW7ZbTA==
+"@canonical/cookie-policy@4.0.0":
+  version "4.0.0"
+  resolved "https://registry.yarnpkg.com/@canonical/cookie-policy/-/cookie-policy-4.0.0.tgz#83341c8e3d9ec505d3a9b8c580580117c6231ab9"
+  integrity sha512-C3eY/yKHJ/YggHymFKzxJkyJmR/M47BUCGKCfptKpOHyUVc7Kq/cu1E8A1OZF/Owkya2+nThyAQo6skpm7nVPg==
 
-"@canonical/global-nav@3.9.0":
-  version "3.9.0"
-  resolved "https://registry.yarnpkg.com/@canonical/global-nav/-/global-nav-3.9.0.tgz#00708ea529e85f25f217d2da3c2891328847813d"
-  integrity sha512-dFE9ioSSh5BZkG/s9o1HVNUB23HFbkfD4VWPFFxR+YRNNgHjtY5c3WdEMcsHnSL+OnYj0xv5ZqSl/rppI9hdCQ==
+"@canonical/global-nav@4.0.0":
+  version "4.0.0"
+  resolved "https://registry.yarnpkg.com/@canonical/global-nav/-/global-nav-4.0.0.tgz#38c41105fa4d90ae4183ff458f4c018b9a93548c"
+  integrity sha512-KSawXydVacDzNdBjTWMOI0arPmU07xs4qrMvfq4ibY43dXj4jPIlS4uMCQuS92x2oZ0lIIzEuZAeSvN95lnx9A==
   dependencies:
     vanilla-framework "4.35.0"
 
@@ -2346,15 +2346,15 @@ util-deprecate@^1.0.2:
   resolved "https://registry.yarnpkg.com/util-deprecate/-/util-deprecate-1.0.2.tgz#450d4dc9fa70de732762fbd2d4a28981419a0ccf"
   integrity sha1-RQ1Nyfpw3nMnYvvS1KKJgUGaDM8=
 
-vanilla-framework@3.15.1:
-  version "3.15.1"
-  resolved "https://registry.yarnpkg.com/vanilla-framework/-/vanilla-framework-3.15.1.tgz#3059f97e1fff68f3a274dd2950e2daa5409eeb21"
-  integrity sha512-wOHprZ01HyMByojT2RlhLL18Jq8P4U7wIfkMIH0fwjbR4HR6rbhaCbh1zh9Fkot+KBdgNQGTgqWw52liDtHmNA==
-
 vanilla-framework@4.35.0:
   version "4.35.0"
   resolved "https://registry.yarnpkg.com/vanilla-framework/-/vanilla-framework-4.35.0.tgz#b01bbb525ad3211690c9f10580ca2e00a37a8ab1"
   integrity sha512-vF8M9vsXiOpJEonFXiTVhY0rXOzNtoWpkhBcCVpyPb4+oHBx0/FaNcX5GAiQpfdT6Q/AAeRYyWwRUDObq6R8uw==
+
+vanilla-framework@4.62.3:
+  version "4.62.3"
+  resolved "https://registry.yarnpkg.com/vanilla-framework/-/vanilla-framework-4.62.3.tgz#2e51fb53c344dc9a312cff560a8f8d887aaaa561"
+  integrity sha512-ym0pzJUJ1Cx4YQOW4Q3QFBtPBIkbGbEFSmW6oMCy/O2jEqLtO8jO11c1hc1HmpL3rYNAiv9usqZAtteMB8Q4xQ==
 
 verbalize@^0.1.2:
   version "0.1.2"
