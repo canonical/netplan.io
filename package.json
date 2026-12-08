@@ -34,7 +34,7 @@
   "dependencies": {
     "@canonical/cookie-policy": "4.0.0",
     "@canonical/global-nav": "4.0.0",
-    "vanilla-framework": "4.62.3"
+    "vanilla-framework": "4.62.4"
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
